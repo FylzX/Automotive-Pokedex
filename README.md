@@ -39,14 +39,14 @@
 | 002 | California T | 待鉴定，还没认准是不是 T 版 |
 | 003 | 458 Speciale | 待鉴定，还得和 458 Italia 对照一下 |
 | 004 | 488 GTB | — |
-| 005 | F8 Tributo | 我见到的那辆居然装了尾翼 |
+| 005 | F8 Tributo | 见到的那辆装了尾翼 |
 | 006 | F12berlinetta | — |
 | 007 | F12tdf | 专门去对面小区找过它，还听过它的 V12 |
 | 008 | 812 Superfast | — |
 | 009 | GTC4Lusso | — |
 | 010 | Roma | — |
 | 011 | 296 GTB | — |
-| 012 | SF90 Stradale | 黑色和黄色的「顺丰 90」都见过 |
+| 012 | SF90 Stradale | 黑色和黄色的顺丰90都见过 |
 | 013 | SF90 Spider | — |
 | 014 | Purosangue | FUV |
 | 015 | SF-25 | 2025 F1 赛车 |
@@ -59,7 +59,7 @@
 | 017 | 911 Carrera S | — |
 | 018 | 911 Carrera 4S | — |
 | 019 | 911 Carrera GTS | — |
-| 020 | 911 Targa 4S | 那辆车上有 RUF 的标，我怀疑是车主自己贴的 |
+| 020 | 911 Targa 4S | 那辆车上有 RUF 的标，怀疑是车主自己贴的 |
 | 021 | 911 Turbo | — |
 | 022 | 911 Turbo S | — |
 | 023 | 911 GT3 | 没记清是哪一代 |
@@ -69,7 +69,7 @@
 | 027 | Cayman（981） | — |
 | 028 | 718 Boxster | — |
 | 029 | 718 Cayman | — |
-| 030 | 718 Spyder | 中规版是 2.0T，我见到的那辆还没确认排量 |
+| 030 | 718 Spyder | 中规版是 2.0T，没确认排量 |
 | 031 | Taycan | 动力版本不细分 |
 
 #### Lamborghini 兰博基尼
@@ -90,7 +90,7 @@
 |---:|---|---|
 | 039 | MP4-12C | 待鉴定 |
 | 040 | 570S | 待鉴定 |
-| 041 | 720S | 还拍过一辆长得很像 765LT 的，可能是 720S 改了套件，可惜没拍到车尾 |
+| 041 | 720S | 还拍过一辆长得很像 765LT 的，可能是 720S 改了套件 |
 | 042 | GT | — |
 | 043 | Artura | — |
 | 044 | MCL39 | 2025 F1 赛车 |
@@ -100,9 +100,9 @@
 | 编号 | 车型 | 备注 |
 |---:|---|---|
 | 045 | SLS AMG | — |
-| 046 | Mercedes-AMG GT | 得翻照片再认认是哪一代 |
+| 046 | Mercedes-AMG GT | - |
 | 047 | Mercedes-AMG GT 63 S 4MATIC+ 4-Door Coupé | — |
-| 048 | Mercedes-AMG GT Black Series F1 Safety Car | 这回见到的可是正牌 F1 安全车 |
+| 048 | Mercedes-AMG GT Black Series F1 Safety Car | F1 安全车 |
 | 049 | Mercedes-AMG GT 63 S F1 Medical Car | F1 医疗车 |
 | 050 | CLS 63 AMG（C218） | 第二代 CLS |
 | 051 | Mercedes-AMG S 63 | 高性能豪华轿车 |
@@ -136,8 +136,8 @@
 | 069 | M2 | — |
 | 070 | M3 | — |
 | 071 | M5 | — |
-| 072 | M6 Coupé | 双门版见过，Gran Coupé 拿不准 |
-| 073 | M8 Coupé | 双门版见过，Gran Coupé 拿不准 |
+| 072 | M6 Coupé | - |
+| 073 | M8 Coupé | - |
 
 #### Audi 奥迪
 
@@ -184,7 +184,7 @@
 
 | 编号 | 车型 | 备注 |
 |---:|---|---|
-| 090 | Zonda Cinque | 硬顶版，我拍到过最稀有的车 |
+| 090 | Zonda Cinque | 硬顶版，见过最稀有的车 |
 
 #### BRABUS 巴博斯
 
@@ -336,28 +336,16 @@
 
 | 编号 | 车型 | 备注 |
 |---|---|---|
-| EX-01 | Mercedes-Benz E 260（W212） | 我家的德国进口「四眼」，至今不知道它是怎么混进跑车相册的 |
+| EX-01 | Mercedes-Benz E 260（W212） | 自己家的 |
 | EX-02 | Mitsubishi Lancer EX | 普通版 Lancer EX，和 Evo 得分开算 |
 | EX-03 | Tesla Model Y | 前铲、扩散器，连底部中央尾灯都装上了 |
 
-## 关于大陆引进的几条笔记
-
-| 车型 | 备注 |
-|---|---|
-| Lexus LC 500h | 大陆正式引进的混动版本 |
-| Porsche 718 Spyder | 中规版用的是 2.0T，海外常见的是 4.0L |
-| Ford Mustang Shelby GT500 | 老款在大陆有实拍和销售记录，我见到的那辆还没认准 |
-| Dodge Challenger | 查到过平行进口的车源 |
-| Bufori La Joya、BRABUS B50 | 都查到过大陆引进的记录 |
-| Lamborghini Aventador SVJ Roadster | 当年公布过中国内地的官方售价 |
-| Pagani Zonda Cinque | 本人实拍，具体怎么进口的就不知道了 |
-| F1 赛车、GT3 Cup 及赛事保障车辆 | 在赛道见到也算，不要求能上路 |
 
 ## 还没认准的车
 
 458 Speciale、MP4-12C、570S、DB9、Shelby GT500 和 Impreza WRX STI 都得再看看。那辆 California 到底带不带 T，我也拿不准。
 
-相册里还有几辆法拉利、捷豹和阿斯顿·马丁没认出来，等认出来再补。这里只放文字，照片先留在相册里。
+相册里还有几辆法拉利、捷豹和马丁没认出来，等认出来再补。这里只放文字，照片先留在相册里。
 
 ## 稀有与特别收藏
 
@@ -365,17 +353,17 @@
 
 | 编号 | 车型 | 特别之处 |
 |---:|---|---|
-| 090 | **Pagani Zonda Cinque** | 硬顶版全球只有 5 辆，其中一辆就在我的相册里 |
-| 007 | **Ferrari F12tdf** | 全球限量 799 辆，偏偏记得大灯里全是雾，却已经想不起那台 V12 的声音了 |
+| 090 | **Pagani Zonda Cinque** | 硬顶版全球只有 5 辆 |
+| 007 | **Ferrari F12tdf** | 全球限量 799 辆，大灯里全是雾，却已经想不起那台 V12 的声音了 |
 | 037 | **Lamborghini Aventador SVJ Roadster** | 全球限量 800 辆，搭载自然吸气 V12 的敞篷超跑 |
-| 110 | **Bufori La Joya** | 那辆看起来像老爷车的马来西亚手工跑车 |
+| 110 | **Bufori La Joya** | 马来西亚手工跑车 |
 | 091 | **BRABUS B50** | 巴博斯在奔驰的基础上改出来的 B50 |
 
 ### 赛车与赛事车辆
 
 | 编号 | 车型 | 特别之处 |
 |---:|---|---|
-| 048 | **Mercedes-AMG GT Black Series F1 Safety Car** | 和那辆穿着安全车涂装的白色 CLA 45 一起看最有意思 |
+| 048 | **Mercedes-AMG GT Black Series F1 Safety Car** | F1 安全车 |
 | 049 | **Mercedes-AMG GT 63 S F1 Medical Car** | F1 医疗车 |
 | 025 | **Porsche 911 GT3 Cup** | 保时捷单一品牌赛事用车 |
 | 015、044、053、064、111–116 | **2025 Formula 1 全赛季赛车** | 十支车队的赛车全部集齐 |
