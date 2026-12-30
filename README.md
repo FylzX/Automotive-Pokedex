@@ -9,12 +9,12 @@
 | 2025 赛季 F1 赛车（计入主图鉴） | 10 / 10 |
 | 特殊收藏（不计入主图鉴） | 3 |
 
-本图鉴记录收藏者亲眼见过的车型，而非全部在售车型，也不是车辆所有权清单。实拍与回忆均可作为收录来源；车型及原厂身份未确认的条目明确标记待鉴定。没有记录到的年款、动力版本、车牌与具体地点不作推断。
+本图鉴记录本人亲眼见过的汽车，车型或原厂身份不确定的条目标记为待鉴定。
 
 ## 收录规则
 
 - 核心类别：超跑、跑车、GT、原厂公路性能车、专业赛车。
-- 公路运动定位鲜明的性能 SUV、运动轿车及特殊赛事保障车辆可按收藏者决定保留；普通豪华车、普通 SUV、硬派越野车及仅加装运动套件的普通车不因此入选。
+- 收录部分公路性能 SUV、运动轿车及赛事保障车辆，不收录普通豪华车、普通 SUV、硬派越野车或仅加装运动套件的普通车。
 - 中国大陆未正式引进不等于没有平行进口或赛事入境可能，也不等于实际目击的车辆为假车。车型身份与准入资格分别判断。
 - 不将单纯贴标、仿制外观、改装包围作为新增原厂车型的证据。
 - 同一车型的不同颜色、常规年款不重复计数；图鉴已明确区分的性能版本、车身版本及特定赛车保留独立条目。
@@ -41,7 +41,7 @@
 | 011 | 296 GTB | — |
 | 012 | SF90 Stradale | 曾见黑色、黄色实车。 |
 | 013 | SF90 Spider | — |
-| 014 | Purosangue | FUV，作为高性能车型特例保留。 |
+| 014 | Purosangue | FUV。 |
 | 015 | SF-25 | 2025 F1 赛车。 |
 
 #### Porsche 保时捷
@@ -75,7 +75,7 @@
 | 035 | Huracán STO | — |
 | 036 | Aventador | 硬顶；疑似假 SV、假 Revuelto 不单独收录。 |
 | 037 | Aventador SVJ Roadster | 敞篷版。 |
-| 038 | Urus | 高性能 SUV，按收藏者决定保留。 |
+| 038 | Urus | 高性能 SUV。 |
 
 #### McLaren 迈凯伦
 
@@ -83,7 +83,7 @@
 |---:|---|---|
 | 039 | MP4-12C | 待鉴定。 |
 | 040 | 570S | 待鉴定。 |
-| 041 | 720S | 另有一张疑似 765LT 外观套件改装车辆的照片；因原厂身份未证实，归此条附记，不增加数量。 |
+| 041 | 720S | 见过疑似改装 765LT 外观套件的 720S，原厂身份待确认。 |
 | 042 | GT | — |
 | 043 | Artura | — |
 | 044 | MCL39 | 2025 F1 赛车。 |
@@ -98,7 +98,7 @@
 | 048 | Mercedes-AMG GT Black Series F1 Safety Car | 真实 F1 安全车，非普通仿涂装。 |
 | 049 | Mercedes-AMG GT 63 S F1 Medical Car | F1 医疗车（赛事保障车辆）。 |
 | 050 | CLS 63 AMG（C218） | 第二代 CLS。 |
-| 051 | Mercedes-AMG S 63 | 高性能豪华轿车，按收藏者决定保留。 |
+| 051 | Mercedes-AMG S 63 | 高性能豪华轿车。 |
 | 052 | Mercedes-AMG CLA 45 | 曾见白色安全车风格涂装，不认定为真实官方安全车。 |
 | 053 | Mercedes-AMG F1 W16 E PERFORMANCE | 2025 F1 赛车。 |
 | 054 | SLK | — |
@@ -156,8 +156,8 @@
 | 编号 | 车型 | 备注 |
 |---:|---|---|
 | 083 | Emira | — |
-| 084 | Eletre | 运动型纯电 SUV，按收藏者决定保留。 |
-| 085 | Emeya | 纯电 GT，按收藏者决定保留。 |
+| 084 | Eletre | 运动型纯电 SUV。 |
+| 085 | Emeya | 纯电 GT。 |
 
 #### Bentley 宾利
 
@@ -204,7 +204,7 @@
 
 | 编号 | 车型 | 备注 |
 |---:|---|---|
-| 095 | Challenger | 经尾部辨认修正，非 Charger。 |
+| 095 | Challenger | — |
 
 #### Ford 福特
 
@@ -244,7 +244,7 @@
 
 | 编号 | 车型 | 备注 |
 |---:|---|---|
-| 103 | LC 500h | 由 LC 500 修正为大陆正式引进的混动版本。 |
+| 103 | LC 500h | 大陆正式引进的混动版本。 |
 
 #### Honda 本田
 
@@ -335,36 +335,16 @@
 
 ## 大陆引进与身份审查备注
 
-| 车型 | 处理与理由 |
+| 车型 | 备注 |
 |---|---|
-| Lexus LC 500 / LC 500h | 大陆常规官方引进为 LC 500h；收藏者已确认按 LC 500h 登记。 |
-| McLaren 765LT | 未找到可靠大陆注册案例，且 720S 可能改装相似外观；因实拍无法确认原厂身份，移出独立条目。此结论并非证明该车辆一定是改装车。 |
-| Porsche 718 Cayman GT4 | 未找到常规官方引进证据，有平行进口销售线索；按收藏者决定删除。 |
+| Lexus LC 500h | 大陆正式引进的混动版本。 |
 | Porsche 718 Spyder | 大陆有正式引进记录，常规中规版本为 2.0T，非海外常见 4.0L。 |
 | Ford Mustang Shelby GT500 | 有老款大陆目击与销售线索，新款仍需确认实际版本以及身份，不以蛇标定案。 |
-| Dodge Challenger | 有平行进口渠道线索，保留。 |
-| Bufori La Joya、BRABUS B50 | 有大陆引进线索，保留。 |
-| Lamborghini Aventador SVJ Roadster | 有大陆官方上市价格记录，保留。 |
-| Pagani Zonda Cinque | 收藏者实拍目击，有大陆实车记录；不据此推断具体车辆的进口渠道。 |
+| Dodge Challenger | 有平行进口渠道线索。 |
+| Bufori La Joya、BRABUS B50 | 有大陆引进线索。 |
+| Lamborghini Aventador SVJ Roadster | 有大陆官方上市价格记录。 |
+| Pagani Zonda Cinque | 本人实拍，有大陆实车记录；不据此推断具体车辆的进口渠道。 |
 | F1 赛车、GT3 Cup 及赛事保障车辆 | 不以普通民用车道路注册资格作为收录条件。 |
-
-参考资料（用于上述部分核查，并非逐车准入证明）：
-
-- [汽车之家：迈凯伦 765LT 车型报价及上市状态](https://www.autohome.com.cn/5677/price.html)
-- [汽车之家：765LT 发布与外观特征](https://www.autohome.com.cn/news/202003/975977.html)
-- [新浪汽车：天津经销商 Cayman GT4 平行进口销售信息（经销商提供，未独立验证上牌）](https://auto.sina.cn/sales/2023-11-28/detail-imzwcxcv6606658.d.html)
-- [CarNewsChina：2013 款 Shelby GT500 北京目击记录](https://carnewschina.com/2013/02/15/spotted-in-china-ford-mustang-shelby-gt500/)
-- [汽车之家：2019 上海车展 Aventador SVJ Roadster](https://www.autohome.com.cn/news/201904/933818.html)
-
-## 移出、排除及修正记录
-
-| 类别 | 车型或事项 |
-|---|---|
-| 身份不明 / 疑似改装 | McLaren 765LT、疑似假 Lamborghini Revuelto、疑似假 SV 系列车辆、疑似 RUF 贴标车辆。 |
-| 收藏者主动删除 | Porsche 718 Cayman GT4、Porsche Panamera。 |
-| 非核心车型定位 | Rolls-Royce Phantom、仰望 U8、普通小米 SU7、Bentley Flying Spur、Bentley Bentayga、Maserati Levante、Maserati Quattroporte、Maserati Ghibli、Jaguar F-PACE、普通 Alfa Romeo Giulia、Mercedes-AMG G 63。 |
-| 名称修正 | Lexus LC 500 → LC 500h；Dodge Charger → Challenger；Mazda MX-9 → MX-5。 |
-| 数量校订 | 先前口头统计为 115 项，重新逐项列出并计入明确目击的 Civic Type R 后为 116 项。 |
 
 ## 待确认事项
 
